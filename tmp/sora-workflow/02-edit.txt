@@ -1,0 +1,9 @@
+Primary request: same shot and framing; shift the palette to teal, sand, and rust while keeping Mossy unchanged
+Scene/background: same lantern-lit market alley and same dusk atmosphere
+Subject: Mossy, unchanged silhouette and moss texture
+Action: same movement timing as original shot
+Camera: same tracking move, same lens feel, same framing
+Lighting/mood: slightly warmer backlight with gentle haze
+Timing/beats: preserve original beat timing exactly
+Constraints: keep subject identity, path, pacing, and camera move unchanged; change only palette and warmth
+Avoid: composition drift, added props, extra characters, motion jitter

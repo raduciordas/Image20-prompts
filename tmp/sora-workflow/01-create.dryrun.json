@@ -1,0 +1,10 @@
+{
+  "dry_run": true,
+  "request": {
+    "endpoint": "/v1/videos",
+    "model": "sora-2",
+    "prompt": "Use case: product teaser for a non-human mascot app launch\nPrimary request: Mossy, a moss-covered teapot mascot, jogs through a lantern-lit old-town market at dusk\nScene/background: cobblestone alley, hanging lanterns, light mist after rain\nSubject: Mossy, small ceramic teapot body, moss texture clearly visible\nAction: Mossy jogs five steps, pauses, looks up toward a glowing sign in the final beat\nCamera: smooth tracking shot at shoulder height, 35mm lens, one continuous move\nLighting/mood: warm practical lantern light with soft cool fill from sky\nColor palette: moss green, warm amber, slate blue, copper\nStyle/format: cinematic, premium ad look, realistic textures\nTiming/beats: 0-2s jog; 2-3s pause; 3-4s look-up beat\nAudio: gentle market ambience, soft footsteps, no music\nConstraints: one subject only, stable motion, readable silhouette\nAvoid: flicker, jitter, extra characters, fast whip pans",
+    "seconds": "4",
+    "size": "1280x720"
+  }
+}

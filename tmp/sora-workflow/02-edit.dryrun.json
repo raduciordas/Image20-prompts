@@ -1,0 +1,10 @@
+{
+  "dry_run": true,
+  "request": {
+    "endpoint": "/v1/videos/edits",
+    "prompt": "Primary request: same shot and framing; shift the palette to teal, sand, and rust while keeping Mossy unchanged\nScene/background: same lantern-lit market alley and same dusk atmosphere\nSubject: Mossy, unchanged silhouette and moss texture\nAction: same movement timing as original shot\nCamera: same tracking move, same lens feel, same framing\nLighting/mood: slightly warmer backlight with gentle haze\nTiming/beats: preserve original beat timing exactly\nConstraints: keep subject identity, path, pacing, and camera move unchanged; change only palette and warmth\nAvoid: composition drift, added props, extra characters, motion jitter",
+    "video": {
+      "id": "video_SAMPLE123"
+    }
+  }
+}

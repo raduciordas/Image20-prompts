@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Carousel Posts"
+  short_description: "Plan and write strategic Instagram carousel posts"
+  default_prompt: "Use $instagram-carousel-posts to create a 7-slide educational Instagram carousel with caption, CTA variants, and hashtags."

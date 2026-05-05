@@ -1,0 +1,126 @@
+﻿                      Discuss
+                     complete
+                Review Today’s Lesson Vocabulary
+ Generative AI responsibly?
+ is 
+ is a 
+ is a chatbot. This chatbot allows you to search for specific information, generate text, and create images based on prompts you write.
+ is a set of instructions given to an AI tool to help it focus on a specific topic, task, or purpose.
+ is a set of steps or rules to follow in order to solve a problem or accomplish a specific task.
+ means to have a machine or device carry out a task
+ or a series of instructions, allowing  a machine to participate in human-like interactions and conversations.
+ Preview the Vocabulary
+ students will further their understanding of artificial intelligence and how it is shaping our world. Students will also begin to recognize the 6 principles that guide AI development and use.
+ such as images, text, or music, based on patterns and data it has been trained on.
+ using computer 
+ Why must the instructions to generative AI be detailed and specific?”
+(these activities require prior coding in Minecraft lessons)
+(This activity can be utilized throughout all video lessons) 
+.
+. 
+?
+“Classical AI” refers to ____________________________________________________.
+“Give me instructions to get a basketball through a hoop.”
+“Make it your own”
+A 
+A chatbot is a type of generative AI that can create 
+A principle is a rule or set of rules for good behavior.
+a set of instructions given to an AI tool to help it focus on a specific topic, task, or purpose.
+Activities to 
+activity
+Activity 1: Giving Instructions 
+Activity 2: The Principles of 
+Activity 3: Generation AI
+activity,
+algorithm
+algorithms
+An 
+An algorithm is a set of steps or rules to follow in order to solve a problem or accomplish a specific task.
+and Algorithm Creation
+Artificial intelligence is a branch of computer science that ____________________________________________________.
+automate
+automated
+Based on what you have learned so far, what differences and similarities do you see between generative AI and predictive AI?
+Big Question: How are AI and 
+Big Question: How do we use
+Big Question: What is 
+chatbot
+Code.org’s How AI Works Video Series
+Conversations Automated through Chatbots
+Copilot for Microsoft
+Did the chatbot give Chicken correct instructions for making a trick shot? Why or why not?
+Elem
+Elementary:
+f
+Further Learning
+generative
+Generative AI
+Generative AI different?
+Generative AI is a powerful category of AI that includes models that generate text, images, videos, or music.
+Generative AI is most effective for generating new information like content, images, identifying patterns in data, and producing text.
+generative AI?
+Generative Artificial Intelligence
+Generative Artificial Intelligence (AI)
+Grades 6 and up:
+Have you heard the term chatbot before? Have you used a chatbot? 
+Have you or your family used this chatbot or another chatbot?
+Hey, Chicken! What is Generative AI?
+Hour of code: Generation AI
+https://education.minecraft.net/en-us/lessons/sequencing
+Human conversations can be 
+I will identify how to use AI responsibly
+I will identify the difference between predictive AI and generative AI
+I will identify ways that  generative AI help us with tasks
+I will learn about chatbots
+I will learn what Generative AI is and is not
+If you would like to edit these slides, please make a copy for personal use.
+In the video, Chicken struggled to give the chatbot precise instructions. Remember, AI operates based on the instructions it receives, as it doesn't have human understanding.
+In this
+In this activity we are going to discuss 6 principles for being responsible with AI. 
+In this Minecraft Education 
+insert image 
+Instructions
+is a powerful category of AI that includes models that generate text, images, videos, or music.
+lesson plan and discussion guide
+Let’s look at this prompt together, do you think it’s specific enough for the chatbot? What can we do to make it more specific? 
+Let’s Review-Fill in the Blank
+Look at the word, do you know the meaning?
+Making a Flower Maze in Minecraft!
+new content,
+ompt
+p
+Please refer to the
+Predictive AI
+Predictive AI is useful  for analyzing patterns to make forecasts and predictions, aiding in decision-making processes.
+program 
+prompt
+Questions to 
+r
+Responsible AI	
+Review the Lesson Big Ideas
+Some examples of classical AI include_______________________________________________________________________________________________.
+Specific Instructions and Algorithms
+Teachers Notes
+that is designed to converse with human beings
+to deepen your knowledge of artificial intelligence
+to have a machine or device carry out a task.
+Turn and Talk
+Using Generative AI Responsibly
+v
+Video to watch
+we are going to practice writing algorithms. We are going to create a simple algorithm that guides a character through a series of tasks, that will remind us the importance of giving clear and specific instructions.
+What did Chicken have to do to complete the trick shot?
+What do you think of the instructions that Chicken gave the chatbot? 
+What do you think of when you hear the word 
+What does the speaker mean when they say “review what the AI tells you and make it your own?”
+What else can we add to these lists?
+What have we learned so far about using AI responsibly? 
+What is generative AI?  
+What lesson can we learn from Chicken’s interaction with the chatbot for his trick shot creation
+What type of AI is used in the car’s GPS or mapping system?
+What was Chicken watching at the start of the video?
+What will we learn today?
+when facilitating this lesson
+Why does generative AI only do what you tell it to do? 
+Why wasn’t it enough that the chatbot helped Chicken get the basketball in the basket?
+Why wouldn’t this type of AI be preferred for help with making a “trick shot?”

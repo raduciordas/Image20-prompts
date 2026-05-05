@@ -1,0 +1,11 @@
+{
+  "dry_run": true,
+  "request": {
+    "endpoint": "/v1/videos/extensions",
+    "prompt": "Primary request: continue the same scene forward in time as Mossy reaches the alley exit and a sunrise glow appears beyond rooftops\nScene/background: same old-town alley, transition from dusk toward early dawn glow in distance\nSubject: Mossy, same scale and silhouette continuity\nAction: Mossy resumes jogging for two steps, slows, and stops at the alley opening to look toward the horizon\nCamera: continue the same tracking direction, then subtle rise in final seconds\nLighting/mood: warm edge light increases gradually from the alley exit\nTiming/beats: 0-3s two jogging steps; 3-6s slow and stop; 6-8s look to horizon\nAudio: ambient city dawn tone, soft wind, no dialogue\nConstraints: preserve motion continuity from prior clip, no hard cut feeling\nAvoid: sudden scene change, jumpy motion, new subjects",
+    "seconds": "8",
+    "video": {
+      "id": "video_SAMPLE123"
+    }
+  }
+}
